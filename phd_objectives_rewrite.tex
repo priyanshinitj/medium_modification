@@ -1,0 +1,271 @@
+\documentclass[aspectratio=169]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{beaver}
+
+\usepackage{amsmath}
+\usepackage{booktabs}
+
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+
+\title[PhD Objectives: AMPT \& CQMF]{Proposed Research Objectives for Ph.D.}
+\author[Reetanshu Pandey]{Reetanshu Pandey \\ \vspace{0.2cm} \small Registration Number: 24513104 \\ \vspace{0.2cm} \small Supervisor: Dr. Suneel Dutt}
+\institute[NIT Jalandhar]{Dr. B. R. Ambedkar National Institute of Technology \\ Jalandhar, Punjab, 144008}
+\date{May 19, 2026}
+
+\begin{document}
+
+% Slide 1: Title
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% Slide 2: Introduction
+\begin{frame}{Introduction}
+    \textbf{Central Question:} How are hadron properties modified in dense baryonic matter, and what are the observable consequences?
+
+    \vspace{0.2cm}
+    \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+    \textbf{Meson Structure}
+    \begin{itemize}
+        \item TMDs, GPDs, form factors of pseudoscalar mesons modified by density-dependent quark masses.
+    \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+    \textbf{Heavy-Ion Collisions}
+    \begin{itemize}
+        \item RHIC BES ($\sqrt{s_{NN}} = 7.7$--$39$~GeV): $\mu_B \approx 250$--$420$~MeV; chiral restoration effects accessible via flow and particle production.
+    \end{itemize}
+    \end{column}
+    \end{columns}
+
+    \vspace{0.3cm}
+    \textbf{The Tool --- CQMF:} Chiral SU(3) quark mean-field model with scalar ($\sigma, \zeta, \delta$) and vector ($\omega, \rho$) fields $\rightarrow$ yields $m^*_q(\rho_B)$ and $V_q(\rho_B)$ with thermodynamic consistency. $\rho_0 = 0.16$~fm$^{-3}$ (nuclear saturation density).
+\end{frame}
+
+% Slide 3: Roadmap
+\begin{frame}{Research Roadmap}
+    \begin{block}{Strategy: CQMF provides density-dependent quark properties for two complementary studies.}
+    \end{block}
+    \vspace{0.2cm}
+    \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+    \textbf{Thrust I: Meson Structure}
+    \begin{enumerate}
+        \item CQMF $\rightarrow$ in-medium quark masses
+        \item LCQM light-front wave functions
+        \item Kaon TMDs, GPDs, form factors
+        \item[\textbf{$\Rightarrow$}] \textbf{Objectives 1 \& 2}
+    \end{enumerate}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+    \textbf{Thrust II: Heavy-Ion Physics}
+    \begin{enumerate}
+        \item CQMF $\rightarrow$ modified partonic scattering
+        \item Couple into AMPT ZPC cascade
+        \item Extract sector-specific signatures in collective flows and yields:
+        \begin{itemize}
+            \item[3.] Pion collective flow \& bulk production
+            \item[4.] Kaon flow \& strangeness systematics
+            \item[5.] Baryon stopping \& particle--antiparticle splitting
+        \end{itemize}
+    \end{enumerate}
+    \end{column}
+    \end{columns}
+\end{frame}
+
+% Slide 4: Lit Review I
+\begin{frame}{Literature Review I: Meson Structure in Nuclear Medium}
+    \begin{itemize}
+        \item \textbf{EMC Effect:} Nuclear medium modifies internal hadron structure (Aubert et al., 1983). Governed by density-dependent quark masses and meson exchanges.
+        \item \textbf{Kaons Poorly Constrained:} Only sparse Drell-Yan data from CERN NA3 (Badier et al., 1980) constrains kaon PDFs. Far less studied than pions.
+        \item \textbf{Kaons in Nuclear Matter:} Significant in-medium modifications predicted due to $u$-$\bar{s}$ mass asymmetry (Tsushima et al., 2001). Connects to kaon condensation and strangeness production.
+        \item \textbf{LCQM:} Light-Cone Quark Model --- relativistic framework for TMDs, GPDs, and form factors from light-front wave functions (BHL prescription).
+    \end{itemize}
+\end{frame}
+
+% Slide 5: Lit Review II
+\begin{frame}{Literature Review II: Transport Models at BES Energies}
+    \begin{itemize}
+        \item \textbf{AMPT Model} (Lin et al., 2005): Describes bulk observables at top RHIC energies. At low BES energies, requires additional medium effects to describe key observables.
+        \item \textbf{Experimental Evidence for Medium Effects:}
+        \begin{itemize}
+            \item $v_2(p) > v_2(\bar{p})$ at 7.7~GeV (STAR, 2016)
+            \item Net-proton $dv_1/dy$ minimum at 11.5--19.6~GeV (STAR, 2014)
+            \item Net-kaon $dv_1/dy$ deviates from coalescence sum rule at 7.7~GeV (STAR, 2018)
+        \end{itemize}
+        \item \textbf{Early-time vs late-time collective flow:} Directed flow ($v_1$) probes EoS softening at early times; elliptic flow ($v_2$) reflects late-stage pressure gradients. Simultaneously reproducing both remains open (Danielewicz et al., 2002).
+    \end{itemize}
+\end{frame}
+
+% Slide 6: Lit Review III
+\begin{frame}{Literature Review III: The State-of-the-Art Gap}
+    \begin{itemize}
+        \item \textbf{Previous Approaches:} Xu, Ko et al.\ (2014) added hadronic mean-field potentials \textit{after hadronization} --- explains $v_2$ splitting but is not derived from a chiral EoS.
+        \item \textbf{The Gap:} Coupling a flavor-dependent SU(3) CQMF EoS directly into the \textit{partonic scattering cascade} of AMPT with dynamic local density has not been explored within this framework.
+        \item \textbf{Opportunity:}
+        \begin{itemize}
+            \item Modify the partonic phase with CQMF-derived $m^*_q(\rho_B)$ and $V_q(\rho_B)$.
+            \item Dynamic local baryon density $\rho_B(\mathbf{x}, t)$ via Gaussian kernel with Lorentz-corrected proper density --- not a fixed uniform density.
+            \item Microscopic, chiral-symmetry-based origin for medium effects.
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+% Slide 7: Overarching Goal
+\begin{frame}{Overarching Goal}
+    \begin{block}{Proposal}
+    To study the in-medium properties of pseudoscalar mesons and baryons using the chiral SU(3) quark mean-field (CQMF) model --- at the level of internal quark structure and collective dynamics in heavy-ion collisions.
+    \end{block}
+
+    \vspace{0.3cm}
+    \textbf{Five objectives} in two thrusts:
+    \begin{enumerate}
+        \item \textbf{Meson Structure (Obj.\ 1 \& 2):} In-medium kaon TMDs, GPDs, EMFFs, charge radii via LCQM + CQMF.
+        \item \textbf{Heavy-Ion Physics (Obj.\ 3, 4, 5):} Flow and production of $\pi$, $K$, $p$ at BES energies via AMPT + CQMF.
+    \end{enumerate}
+\end{frame}
+
+% Slide 8: Objective 1
+\begin{frame}{Objective 1: In-Medium TMDs and GPDs of Charged Kaons}
+    \textbf{Goal:} Calculate leading-twist valence quark TMDs and GPDs of $K^+$ in symmetric nuclear matter using LCQM with CQMF in-medium inputs.
+    \begin{itemize}
+        \item \textbf{Why:} $K^+$ ($u\bar{s}$) has quarks of different masses. In medium, $m^*_u$ drops faster than $m^*_{\bar{s}}$ $\rightarrow$ differential modification of quark distributions.
+        \item \textbf{Approach:} Solve CQMF gap equations at $\rho_B = 0$--$3\rho_0$. Feed $m^*_u$, $m^*_s$ into LCQM. Calculate $f_1(x, k_\perp^2)$ TMD and $H(x, 0, t)$ GPD for $u$ and $\bar{s}$.
+        \item \textbf{Deliverables:} Density-dependent $f_1$, $H$, moments $\langle x \rangle$, $\langle k_\perp \rangle$ with flavor decomposition at each $\rho_B$.
+    \end{itemize}
+\end{frame}
+
+% Slide 9: Objective 2
+\begin{frame}{Objective 2: In-Medium EMFFs, Charge Radii, and PDFs of Kaons}
+    \textbf{Goal:} Extract electromagnetic form factors, charge radii, $F_K/F_\pi$ ratio, and valence PDFs from GPDs; compare with experiment and lattice data.
+    \begin{itemize}
+        \item \textbf{Why:} EMFFs encode charge distribution inside the kaon. Vacuum data: Dally et al.\ (1980), Amendolia et al.\ (1986). Lattice: JLQCD (2016). Predicting in-medium evolution directly tests chiral dynamics.
+        \item \textbf{Approach:} Extract $F^u(Q^2)$, $F^{\bar{s}}(Q^2)$; verify $F(0)=1$ at all densities. Compute $\langle r_K^2 \rangle(\rho_B)$ and $F_K/F_\pi$ ratio.
+        \item \textbf{Deliverables:} Density-dependent EMFFs, $\langle r_K^2 \rangle(\rho_B)$, $F_K/F_\pi(\rho_B)$, valence PDFs with comparisons to experiment and lattice.
+    \end{itemize}
+\end{frame}
+
+% Slide 10: AMPT-CQMF Framework
+\begin{frame}{The AMPT-CQMF Framework}
+    \begin{table}
+    \centering
+    \small
+    \begin{tabular}{lll}
+    \toprule
+    \textbf{Feature} & \textbf{Xu, Ko et al.\ (2014)} & \textbf{This work} \\
+    \midrule
+    Potentials applied in & Hadronic phase & \textbf{Partonic phase} (ZPC) \\
+    Origin & Ad-hoc hadronic fields & SU(3) CQMF \\
+    Density treatment & Not local & \textbf{Dynamic local} $\rho_B(\mathbf{x},t)$ \\
+    \bottomrule
+    \end{tabular}
+    \end{table}
+    \begin{itemize}
+        \item \textbf{Local Density:} $\rho_B = (\text{net quark number})/3$ on 3D grid with Gaussian smearing; Lorentz-corrected to proper frame.
+        \item \textbf{Mapping:} $\rho_B \rightarrow$ CQMF gap equations $\rightarrow$ $m^*_q(\rho_B)$, $V_q(\rho_B)$ $\rightarrow$ modified dispersion relation in ZPC scattering.
+        \item \textbf{Energies:} $\sqrt{s_{NN}} = 7.7$, 11.5, 19.6, 27, 39~GeV (STAR BES-I).
+    \end{itemize}
+\end{frame}
+
+% Slide 11: Consistency Checks
+\begin{frame}{Consistency Checks \& Validation Strategy}
+    \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+    \textbf{Physical Consistency}
+    \begin{itemize}
+        \item Potentials via modified dispersion relation $E^{*2} = \mathbf{p}^{*2} + m^{*2}$.
+        \item Energy-momentum conservation verified event-by-event.
+        \item $\rho_B \to 0$: default AMPT recovered exactly.
+        \item Grid spacing / smearing width sensitivity checked.
+    \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+    \textbf{Validation Pipeline}
+    \begin{itemize}
+        \item \textbf{Baseline:} Default AMPT (string melting) reproduces multiplicity, $p_T$ spectra.
+        \item \textbf{Step 1:} Add CQMF; evaluate collective flow patterns (e.g., $v_1$, $v_2$) and particle--antiparticle splitting.
+        \item \textbf{Step 2:} Sensitivity scans in $\sigma_p$, formation time, coalescence parameters, cascade time.
+        \item Isolate CQMF-specific effects from AMPT tuning.
+    \end{itemize}
+    \end{column}
+    \end{columns}
+\end{frame}
+
+% Slide 12: Objective 3
+\begin{frame}{Objective 3: Collective Flow of Pions and EoS Calibration}
+    \textbf{Goal:} Describe pion bulk production and collective flow across BES energies within AMPT-CQMF, establishing the baseline for all subsequent hadron-specific studies.
+    \begin{itemize}
+        \item \textbf{Motivation:} Pions are the most abundant hadrons and constrain the bulk collective background against which any flavor-dependent medium effect must be isolated. Without a controlled pion baseline, kaon and baryon ``medium effect'' claims remain ambiguous.
+        \item \textbf{Comparison data:} $v_1(y)$ (STAR, PRL \textbf{112}, 2014); $v_2(p_T)$ (STAR, PRC \textbf{93}, 2016); $dN/dy$, spectra (STAR, PRC \textbf{96}, 2017).
+        \item \textbf{Deliverables:} Collective flow systematics (e.g., $v_1(y)$, $v_2(p_T)$) of $\pi^\pm$ vs centrality; $dN/dy$, $p_T$ spectra, $\pi^-/\pi^+$ ratio; verification that default AMPT is recovered when $\rho_B \to 0$.
+    \end{itemize}
+\end{frame}
+
+% Slide 13: Objective 4
+\begin{frame}{Objective 4: Kaon Collective Flow and the $K/\pi$ ``Horn''}
+    \textbf{Goal:} Study collective flows and production yields of kaons at BES energies, with emphasis on flavor-dependent CQMF effects and the $K^+/\pi^+$ excitation function.
+    \begin{itemize}
+        \item \textbf{Motivation:} The $K^+/\pi^+$ ratio exhibits a non-monotonic peak (the ``horn'') near $\sqrt{s_{NN}} \sim 7$--$10$~GeV, widely discussed as a signature of deconfinement onset (Gazdzicki \& Gorenstein, 1999). In CQMF, $m^*_s$ drops slower than $m^*_u$, producing a flavor-dependent medium response unique to the strangeness sector.
+        \item \textbf{Connection to Obj.\ 1~\&~2:} The in-medium kaon properties calculated there provide consistent CQMF in-medium quark inputs used in both the structure and transport calculations.
+        \item \textbf{Comparison data:} $v_1(y)$ for $K^\pm$ (STAR, PRL \textbf{120}, 2018); $v_2(p_T)$ (STAR, PRC \textbf{93}, 2016); strange hadrons (STAR, PRC \textbf{102}, 2020).
+        \item \textbf{Deliverables:} Collective flow systematics (e.g., $v_1$, $v_2$) of $K^\pm$, $K^0_S$; $K/\pi$ excitation function and centrality dependence; coalescence sum rule test for net-kaon $v_1$.
+    \end{itemize}
+\end{frame}
+
+% Slide 14: Objective 5
+\begin{frame}{Objective 5: Baryon Stopping and Particle--Antiparticle Flow Splitting}
+    \textbf{Goal:} Investigate net-baryon transport and matter--antimatter flow differences at BES energies within the AMPT-CQMF framework.
+    \begin{itemize}
+        \item \textbf{Motivation:} Three canonical open problems converge in the baryon sector at high $\mu_B$:
+        \begin{itemize}
+            \item The \textit{baryon transport problem}: how net baryon number is redistributed in rapidity at BES energies.
+            \item The \textit{matter--antimatter flow splitting puzzle}: $v_2(p) > v_2(\bar{p})$ at low $\sqrt{s_{NN}}$ --- the largest splitting observed at BES (STAR, PRC \textbf{93}, 2016).
+            \item Net-proton $dv_1/dy$ minimum near 11.5--19.6~GeV, interpreted as EoS softening (Stoecker, NPA \textbf{750}, 2005).
+        \end{itemize}
+        \item \textbf{Comparison data:} $v_1(y)$ for $p$, $\bar{p}$ (STAR, PRL \textbf{112}, 2014); $\Lambda$ (STAR, PRL \textbf{120}, 2018); $dN/dy$ (STAR, PRC \textbf{96}, 2017).
+        \item \textbf{Deliverables:} Collective flow systematics (e.g., $v_1$, $v_2$) of $p$, $\bar{p}$, $\Lambda$, $\bar{\Lambda}$ (including splitting magnitude); net-baryon $dN/dy$; energy dependence across $\sqrt{s_{NN}} = 7.7$--$39$~GeV.
+    \end{itemize}
+\end{frame}
+
+% Slide 15: Summary
+\begin{frame}{Summary}
+    \begin{itemize}
+        \item \textbf{Meson Structure (Obj.\ 1 \& 2):} In-medium kaon TMDs, GPDs, EMFFs, and charge radii using LCQM + CQMF.
+        \item \textbf{Heavy-Ion Physics (Obj.\ 3, 4, 5):} Coupling SU(3) CQMF partonic modifications into the AMPT model to study:
+        \begin{itemize}
+            \item[3.] Pion collective flow and EoS-sensitive collective-flow signatures.
+            \item[4.] Kaon flow, strangeness production, and the $K/\pi$ horn.
+            \item[5.] Baryon stopping and $p$--$\bar{p}$ flow splitting.
+        \end{itemize}
+        \item \textbf{Coherence:} The in-medium kaon properties from Obj.\ 1 \& 2 provide consistent CQMF in-medium constraints for the heavy-ion analysis in Obj.\ 4.
+    \end{itemize}
+    \vspace{0.3cm}
+    \begin{center}
+        \textit{Thank you.}
+    \end{center}
+\end{frame}
+
+% Slide 16: References
+\begin{frame}{References}
+    \scriptsize
+    \begin{enumerate}
+        \item Z.-W.~Lin et al., PRC \textbf{72}, 064901 (2005).
+        \item L.~Adamczyk et al.\ (STAR), PRL \textbf{112}, 162301 (2014).
+        \item L.~Adamczyk et al.\ (STAR), PRL \textbf{120}, 062301 (2018).
+        \item L.~Adamczyk et al.\ (STAR), PRC \textbf{93}, 014907 (2016).
+        \item L.~Adamczyk et al.\ (STAR), PRC \textbf{96}, 044904 (2017).
+        \item STAR Collab., PRC \textbf{102}, 034909 (2020).
+        \item P.~Danielewicz et al., Science \textbf{298}, 1592 (2002).
+        \item H.~Stoecker, NPA \textbf{750}, 121 (2005).
+        \item J.~Xu et al., PRL \textbf{112}, 012301 (2014).
+        \item J.~J.~Aubert et al., PLB \textbf{123}, 275 (1983).
+        \item K.~Tsushima et al., JPG \textbf{27}, 349 (2001).
+        \item E.~B.~Dally et al., PRL \textbf{45}, 232 (1980); S.~R.~Amendolia et al., PLB \textbf{178}, 435 (1986).
+        \item M.~Gazdzicki and M.~I.~Gorenstein, Acta Phys. Polon. B \textbf{30}, 2705 (1999).
+    \end{enumerate}
+\end{frame}
+
+\end{document}

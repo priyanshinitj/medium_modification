@@ -3,11 +3,8 @@
 **/nseed_runtime
 **/start.time
 **/nohup.out
-**/ampt.dat
-**/ana/*.dat
-**/ana/*.log
+**/*.dat
 **/*.log
-**/ana*/*.dat
 **/run*/
 **/star_data/
 *.tar.gz
@@ -29,4 +26,35 @@ __pycache__/
 **/scratch_test/
 **/test.txt
 **/update.b64
+
+# Virtual environments
+**/venv_ampt/
+**/venv/
+**/.venv/
+
+# Ignore zip and tarballs
+*.tar.gz
+*.zip
+
+# Ignore chrome download residues
+*.crdownload
+
+# Ignore simulation sweeps and run directories
+**/scan_2d/
+**/mscale_scan/
+**/vscale_scan/
+**/vsign_test/
+**/seed_test*/
+**/tterr_test/
+**/local_test/
+**/baseline_test/
+**/phase2_test/
+**/highstat_validation/
+**/prod_v*/
+**/pheno_*/
+
+# Ignore git backups
+**/.git_backup/
+
+
 

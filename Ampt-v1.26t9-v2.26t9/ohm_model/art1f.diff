@@ -1,0 +1,85 @@
+--- a/art1f.f
++++ b/art1f.f
+@@ -23194,8 +23194,10 @@ c     Cross section of Deuteron+N elastic (in mb):
+       double precision pt, px, py, pz, p_mag, yrap, phi
+       double precision v1_p_mid, v2_p_mid, v1_pbar_mid, v2_pbar_mid
+       double precision v1_p_fwd, v2_p_fwd, v1_pbar_fwd, v2_pbar_fwd
++      double precision v1_kp_mid, v1_km_mid, v1_kp_fwd, v1_km_fwd
+       
+       integer np_mid, npbar_mid, np_fwd, npbar_fwd
++      integer nkp_mid, nkm_mid, nkp_fwd, nkm_fwd
+       integer i
+       
+       ! Initialize sums
+@@ -23203,11 +23205,19 @@ c     Cross section of Deuteron+N elastic (in mb):
+       v1_pbar_mid = 0.0d0
+       v1_p_fwd = 0.0d0
+       v1_pbar_fwd = 0.0d0
++      v1_kp_mid = 0.0d0
++      v1_km_mid = 0.0d0
++      v1_kp_fwd = 0.0d0
++      v1_km_fwd = 0.0d0
+       
+       np_mid = 0
+       npbar_mid = 0
+       np_fwd = 0
+       npbar_fwd = 0
++      nkp_mid = 0
++      nkm_mid = 0
++      nkp_fwd = 0
++      nkm_fwd = 0
+ 
+       ! Loop over active particles in this run
+       do i = 1, MASSR(1)
+@@ -23245,6 +23255,31 @@ c     Cross section of Deuteron+N elastic (in mb):
+                       endif
+                       npbar_fwd = npbar_fwd + 1
+                   endif
++              ! 23: K+, 21: K-
++              elseif (LB(i) .eq. 23) then
++                  if (abs(yrap) .lt. 0.5d0) then
++                      v1_kp_mid = v1_kp_mid + px/pt
++                      nkp_mid = nkp_mid + 1
++                  elseif (abs(yrap).ge.0.5d0.and.abs(yrap).le.1.d0) then
++                      if (yrap .gt. 0d0) then
++                          v1_kp_fwd = v1_kp_fwd + px/pt
++                      else
++                          v1_kp_fwd = v1_kp_fwd - px/pt
++                      endif
++                      nkp_fwd = nkp_fwd + 1
++                  endif
++              elseif (LB(i) .eq. 21) then
++                  if (abs(yrap) .lt. 0.5d0) then
++                      v1_km_mid = v1_km_mid + px/pt
++                      nkm_mid = nkm_mid + 1
++                  elseif (abs(yrap).ge.0.5d0.and.abs(yrap).le.1.d0) then
++                      if (yrap .gt. 0d0) then
++                          v1_km_fwd = v1_km_fwd + px/pt
++                      else
++                          v1_km_fwd = v1_km_fwd - px/pt
++                      endif
++                      nkm_fwd = nkm_fwd + 1
++                  endif
+               endif
+           endif
+       enddo
+@@ -23254,12 +23289,17 @@ c     Cross section of Deuteron+N elastic (in mb):
+       if (npbar_mid .gt. 0) v1_pbar_mid = v1_pbar_mid / npbar_mid
+       if (np_fwd .gt. 0) v1_p_fwd = v1_p_fwd / np_fwd
+       if (npbar_fwd .gt. 0) v1_pbar_fwd = v1_pbar_fwd / npbar_fwd
++      if (nkp_mid .gt. 0) v1_kp_mid = v1_kp_mid / nkp_mid
++      if (nkm_mid .gt. 0) v1_km_mid = v1_km_mid / nkm_mid
++      if (nkp_fwd .gt. 0) v1_kp_fwd = v1_kp_fwd / nkp_fwd
++      if (nkm_fwd .gt. 0) v1_km_fwd = v1_km_fwd / nkm_fwd
+       
+       open(93, file='ana/ohm_art_time_evolution.dat', access='append',
+      &     status='unknown')
+       write(93, 100) IAEVT, tcur, rcoll, 
+-     &               v1_p_mid, v1_pbar_mid, v1_p_fwd, v1_pbar_fwd
+- 100  format(I6, 1x, F10.4, 1x, F12.2, 4(1x, E14.6))
++     &               v1_p_mid, v1_pbar_mid, v1_p_fwd, v1_pbar_fwd,
++     &               v1_kp_mid, v1_km_mid, v1_kp_fwd, v1_km_fwd
++ 100  format(I6, 1x, F10.4, 1x, F12.2, 8(1x, E14.6))
+       close(93)
+ 
+       return
